@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RUNA Cyber Club</title>
-<meta name="claude:search" content="Сайт сети компьютерных клубов RUNA Cyber Club в Воронеже: три клуба, игровые зоны, игры с видео, оборудование, тарифы, акции, отзывы и онлайн-бронирование. Чёрный фон, стеклянные карточки с большим скруглением, навигация-капсула и оранжевое свечение бренда. Похоже на современный сайт в стиле glassmorphism.">
+<meta name="claude:search" content="Сайт сети компьютерных клубов RUNA Cyber Club в Воронеже: четыре клуба, игровые зоны, игры с видео, оборудование, тарифы, акции, отзывы и онлайн-бронирование. Чёрный фон, стеклянные карточки с большим скруглением, навигация-капсула и оранжевое свечение бренда. Похоже на современный сайт в стиле glassmorphism.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -102,13 +102,13 @@ section{padding:clamp(70px,9vw,120px) 0;position:relative}
  <div class="wrap hg">
   <div class="hl">
    <span class="pill rv" style="align-self:flex-start">Сеть киберклубов · Воронеж</span>
-   <h1 class="rv">Компьютерный<br>клуб RUNA<small>Три клуба в одной сети</small></h1>
+   <h1 class="rv">Компьютерный<br>клуб RUNA<small>Четыре клуба в одной сети</small></h1>
    <p class="rv">Первый в России киберклуб на мониторах 360 Гц. RTX до 4070 Ti, кресла DXRacer, комнаты PS5 на 86 дюймов и админы, которые реально помогают.</p>
    <div class="cta rv"><a class="btn" href="#zones">Смотреть зоны</a><a class="btn or" href="#book">Забронировать место</a></div>
    <div class="hstats rv">
-    <div class="hs glass"><span>Клубов в Воронеже</span><b>3</b></div>
-    <div class="hs glass"><span>Мониторы на всех местах</span><b>360 Гц</b></div>
-    <div class="hs glass"><span>Моисеева 43Б</span><b>24/7</b></div>
+    <div class="hs glass"><span>Клубов в Воронеже</span><b>4</b></div>
+    <div class="hs glass"><span>Мониторы на всех местах</span><b>от 360 Гц</b></div>
+    <div class="hs glass"><span>Все клубы без выходных</span><b>24/7</b></div>
    </div>
   </div>
  </div>
@@ -135,7 +135,8 @@ section{padding:clamp(70px,9vw,120px) 0;position:relative}
 .sh p{margin:0;color:var(--mu);max-width:420px}
 .clubs{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:14px}
 .club{padding:12px;display:flex;flex-direction:column;overflow:hidden}
-.club.main{grid-row:span 2}
+.club.main{grid-row:span 3}
+.club.sm .top{margin-bottom:26px!important}
 .club .ph{position:relative;border-radius:18px;overflow:hidden;flex:1;min-height:300px}
 .club .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .club:hover .ph img{transform:scale(1.04)}
@@ -154,7 +155,7 @@ section{padding:clamp(70px,9vw,120px) 0;position:relative}
 </style>
 <section id="clubs">
  <div class="wrap">
-  <div class="sh rv"><div><span class="pill">Клубы</span><h2>Три клуба <span class="g">в Воронеже</span></h2></div><p>Выбирайте ближайший. Забронировать место можно в любом из трёх прямо на сайте.</p></div>
+  <div class="sh rv"><div><span class="pill">Клубы</span><h2>Четыре клуба <span class="g">в Воронеже</span></h2></div><p>Все работают круглосуточно. Выбирайте ближайший и бронируйте место прямо на сайте.</p></div>
   <div class="clubs" id="clubList"></div>
  </div>
 </section>
@@ -184,6 +185,7 @@ section{padding:clamp(70px,9vw,120px) 0;position:relative}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:none;min-height:42px;padding:0 18px;border-radius:999px;border:0;background:none;color:#bdb8b2;font:500 14px 'Inter',sans-serif;cursor:pointer;transition:all .3s}
 .tab[aria-selected=true]{background:#fff;color:#0a0a0a}
+@media(max-width:760px){.tabs{display:flex;width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding-right:28px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}.tab{flex:0 0 auto;scroll-snap-align:start}.mtop .tabs{flex:1 1 100%}.mtop .btn{width:100%}}
 .zone{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;margin-top:22px}
 .zimg{position:relative;border-radius:var(--r);overflow:hidden;min-height:480px;background:#000;border:1px solid var(--ln)}
 .zimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .9s,transform 1.6s}
@@ -413,7 +415,7 @@ input::-webkit-calendar-picker-indicator{filter:invert(.8)}
      <p style="font-size:14.5px;margin-top:10px">Отправьте её администратору во ВКонтакте или позвоните, чтобы подтвердить место.</p>
      <pre id="msg"></pre>
      <div class="row"><button class="btn" type="button" id="copy">Скопировать</button><a class="btn or" href="https://vk.me/runavrn" target="_blank" rel="noopener">Написать в VK</a></div>
-     <p>Телефон: <a href="tel:+79204091515">+7 (920) 409-15-15</a> · <button type="button" id="again" style="background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit">изменить бронь</button></p>
+     <p>Телефон клуба: <a id="bphone" href="tel:+79204091515">+7 (920) 409-15-15</a> · <button type="button" id="again" style="background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit">изменить бронь</button></p>
     </div>
    </aside>
   </div>
@@ -428,7 +430,14 @@ input::-webkit-calendar-picker-indicator{filter:invert(.8)}
 .rbig .n{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;position:relative}
 .rbig .n b{font:300 clamp(80px,10vw,140px)/.85 var(--d);letter-spacing:-.06em}
 .rbig .n span{font-size:13.5px;color:#c9c4be;text-align:right}
-.rbig .ra{display:flex;flex-wrap:wrap;gap:10px;position:relative}.rbig .ra .btn{flex:1 1 160px}
+.rcl{position:relative;display:grid;gap:6px}
+.rcl div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--ln)}
+.rcl .av{width:34px;height:34px}
+.rcl b{font-weight:500;font-size:14.5px;display:block}.rcl small{color:#c9c4be;font-size:13px}
+.rcl small i{font-style:normal;color:#ffb648}
+.rcl a{font-size:13px;padding:8px 12px;border-radius:999px;white-space:nowrap}
+.rcl .lk{display:flex;gap:6px}.rcl .lk a:first-child{background:linear-gradient(180deg,#ff7038,#ff4d12);color:#fff}.rcl .lk a:last-child{background:rgba(255,255,255,.07);border:1px solid var(--ln)}
+@media(max-width:520px){.rcl div{grid-template-columns:auto minmax(0,1fr)}.rcl .lk{grid-column:1/-1}.rcl .lk a{flex:1;text-align:center}}
 .rlist{display:grid;gap:14px}
 .rc{margin:0;padding:24px 26px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px}
 .rc .av2{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:400 17px var(--d);background:linear-gradient(180deg,#ff7038,#ff4d12);color:#fff}
@@ -438,9 +447,9 @@ input::-webkit-calendar-picker-indicator{filter:invert(.8)}
 </style>
 <section id="reviews">
  <div class="wrap">
-  <div class="sh rv"><div><span class="pill">Отзывы</span><h2>Что говорят <span class="g">гости</span></h2></div><a class="btn wh" href="https://yandex.ru/maps/org/runa/175899878854/reviews/?add-review=true" target="_blank" rel="noopener">Оставить отзыв</a></div>
+  <div class="sh rv"><div><span class="pill">Отзывы</span><h2>Что говорят <span class="g">гости</span></h2></div><a class="btn wh" href="#rate">Оставить отзыв</a></div>
   <div class="rv2">
-   <div class="rbig glass rv"><p>Рейтинг сети на Яндекс Картах. RUNA получила награду «Хорошее место 2026».</p><div class="n"><b>5,0</b><span>138 оценок<br>115 отзывов</span></div><div class="ra"><a class="btn or" href="https://yandex.ru/maps/org/runa/175899878854/reviews/?add-review=true" target="_blank" rel="noopener">Оставить отзыв</a><a class="btn" href="https://yandex.ru/maps/org/runa/175899878854/reviews/" target="_blank" rel="noopener">Все отзывы</a></div></div>
+   <div class="rbig glass rv" id="rate"><p>Рейтинги клубов на Яндекс Картах. Моисеева и Плехановская получили награду «Хорошее место 2026».</p><div class="n"><b>479</b><span>оценок<br>в четырёх клубах</span></div><div class="rcl" id="rcl"></div></div>
    <div class="rlist" id="rgrid"></div>
   </div>
  </div>
@@ -471,25 +480,34 @@ input::-webkit-calendar-picker-indicator{filter:invert(.8)}
 .callc .tel{display:block;font:300 clamp(32px,4vw,52px)/1.05 var(--d);letter-spacing:-.04em;white-space:nowrap;margin:12px 0 auto;padding-bottom:34px;position:relative}
 .callc .row{display:flex;flex-wrap:wrap;gap:10px;position:relative}
 .cl{padding:8px}
-.cl a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px;border-radius:20px;transition:background .3s}
-.cl a+a{margin-top:2px}
-.cl a:hover{background:rgba(255,255,255,.05)}
+.cl .cr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 16px;border-radius:20px;transition:background .3s}
+.cl .cr:hover{background:rgba(255,255,255,.05)}
+.cl .ct2{display:block;font-size:14px;color:#c9c4be;margin-top:2px}.cl .ct2:hover{color:#fff}
 .cl .av{width:46px;height:46px}
 .cl b{display:block;font-weight:500;font-size:16px}.cl small{color:var(--mu);font-size:13.5px}
-.cl em{font-style:normal;font-size:13px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--ln)}
+.cl .em{font-size:13px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--ln);transition:background .3s}.cl .em:hover{background:rgba(255,255,255,.14)}
 .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-top:70px;padding:10px 0 0;color:var(--mu);font-size:13.5px}
 .foot nav{display:flex;flex-wrap:wrap;gap:22px}.foot nav a:hover{color:#fff}
+.mapc{margin-top:14px;padding:10px}
+.mtop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:6px 6px 14px}
+.mtop .btn{min-height:44px;font-size:14px;padding:0 18px}
+.mframe{position:relative;border-radius:20px;overflow:hidden;height:clamp(320px,42vw,480px);background:#111 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M40 0H0v40' fill='none' stroke='%23222'/%3E%3C/svg%3E")}
+.mframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .mcta{display:none}
 @media(max-width:900px){.ct{grid-template-columns:1fr}}
-@media(max-width:520px){.cl em{display:none}.callc .tel{font-size:clamp(28px,8.4vw,36px)}}
+@media(max-width:520px){.cl .em{display:none}.callc .tel{font-size:clamp(28px,8.4vw,36px)}}
 @media(max-width:700px){.mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(140%);transition:transform .5s}.mcta.show{transform:none}.mcta .btn{flex:1}#contacts{padding-bottom:110px}}
 </style>
 <section id="contacts">
  <div class="wrap">
   <div class="sh rv"><div><span class="pill">Контакты</span><h2>На связи <span class="g">каждый день</span></h2></div></div>
   <div class="ct rv">
-   <div class="callc glass"><span>Бронь и вопросы по телефону</span><a class="tel" href="tel:+79204091515">+7 (920) 409-15-15</a><div class="row"><a class="btn or" href="tel:+79204091515">Позвонить</a><a class="btn" href="https://vk.me/runavrn" target="_blank" rel="noopener">Написать в VK</a></div></div>
+   <div class="callc glass"><span>Флагман на Моисеева и вопросы по сети</span><a class="tel" href="tel:+79204091515">+7 (920) 409-15-15</a><div class="row"><a class="btn or" href="tel:+79204091515">Позвонить</a><a class="btn" href="https://vk.me/runavrn" target="_blank" rel="noopener">Написать в VK</a></div></div>
    <div class="cl glass" id="cl"></div>
+  </div>
+  <div class="mapc glass rv">
+   <div class="mtop"><div class="tabs" role="tablist" id="mtabs"></div><a class="btn" id="mopen" href="https://yandex.ru/maps/193/voronezh/chain/runa/109248409451/" target="_blank" rel="noopener">Открыть в Яндекс Картах</a></div>
+   <div class="mframe"><iframe id="mapf" title="Карта клубов RUNA" loading="lazy" allowfullscreen src="https://yandex.ru/map-widget/v1/?theme=dark&amp;ll=39.225%2C51.685&amp;z=12&amp;mode=search&amp;text=chain_id%3A%28109248409451%29"></iframe></div>
   </div>
   <div class="foot"><a class="brand" href="#top"><img src="img/mark.png" alt="">RUNA</a><nav><a href="https://vk.link/runavrn" target="_blank" rel="noopener">ВКонтакте</a><a href="https://franchise.runa-cyber.ru/" target="_blank" rel="noopener">Франшиза</a><a href="#book">Бронирование</a></nav><span>© 2026 RUNA Cyber Club, Воронеж</span></div>
  </div>
@@ -503,16 +521,21 @@ const rub=n=>n.toLocaleString('ru-RU')+' ₽';
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 const clubs=[
- {id:'m',col:'#ff5a1f',addr:'Моисеева, 43Б',main:1,note:'Флагман сети: отдельное двухэтажное здание, все зоны, включая Killer FPS и комнаты PS5. Работает круглосуточно.',short:'Круглосуточно',q:'Воронеж, улица Моисеева, 43Б'},
- {id:'p',col:'#1fc8b4',addr:'Плехановская, 1',note:'Клуб в центре города, мониторы 360 Гц на всех местах.',short:'Центр города',q:'Воронеж, Плехановская улица, 1'},
- {id:'n',col:'#b45cff',addr:'Владимира Невского, 29/1',note:'Клуб в Северном районе, мониторы 360 Гц на всех местах.',short:'Северный район',q:'Воронеж, улица Владимира Невского, 29/1'}
+ {id:'m',col:'#ff5a1f',addr:'Моисеева, 43Б',main:1,org:'175899878854',tel:'+7 (920) 409-15-15',r:'5,0',rc:138,note:'Флагман сети: отдельное двухэтажное здание, все зоны, включая Killer FPS и комнаты PS5.',short:'Флагман',q:'Воронеж, улица Моисеева, 43Б'},
+ {id:'p',col:'#1fc8b4',addr:'Плехановская, 1',org:'31238204496',tel:'+7 (919) 239-15-15',r:'5,0',rc:96,note:'Центр города, рядом с ВГУ. Мониторы RUNA Tech 400 Гц, зоны Standart, Squad, Bootcamp и Killer FPS.',short:'Центр',q:'Воронеж, Плехановская улица, 1'},
+ {id:'n',col:'#b45cff',addr:'Владимира Невского, 29/1',org:'85349761777',tel:'+7 (930) 409-16-16',r:'5,0',rc:222,note:'Северный район. Мониторы 360 Гц и отдельная зона с Alienware на 500 Гц.',short:'Северный район',q:'Воронеж, улица Владимира Невского, 29/1'},
+ {id:'d',col:'#3d8bff',addr:'Димитрова, 131',org:'190189254111',tel:'+7 (992) 054-99-55',r:'4,4',rc:23,note:'Новый клуб сети. Зоны Standart, Hype, Trio, Duo и PS Room.',short:'Новый клуб',q:'Воронеж, улица Димитрова, 131'}
 ];
-const rt=c=>`https://yandex.ru/maps/?text=${encodeURIComponent(c.q)}`;
+const rt=c=>`https://yandex.ru/maps/org/runa/${c.org}/`;const tl=c=>'tel:+'+c.tel.replace(/\D/g,'');
 const acts=c=>`<div class="act"><a class="btn ${c.main?'or':'wh'}" href="#book" data-club="${c.id}">Забронировать</a><a class="btn" href="${rt(c)}" target="_blank" rel="noopener">Маршрут</a></div>`;
 $('clubList').innerHTML=clubs.map(c=>c.main
- ?`<article class="club main glass" style="--c:${c.col}"><div class="ph"><img src="img/row.jpg" alt="Зал RUNA на Моисеева"><span class="pill">Флагман · 24/7</span></div><div class="bd"><div><h3>ул. ${c.addr}</h3><p>${c.note}</p></div>${acts(c)}</div></article>`
- :`<article class="club sm glass" style="--c:${c.col}"><div class="top"><span class="pill">${c.short}</span><span class="av"></span></div><div class="bd"><div><h3>ул. ${c.addr}</h3><p>${c.note}</p></div>${acts(c)}</div></article>`).join('');
-$('cl').innerHTML=clubs.map(c=>`<a href="${rt(c)}" target="_blank" rel="noopener" style="--c:${c.col}"><span class="av"></span><span><b>ул. ${c.addr}</b><small>${c.short}</small></span><em>Маршрут</em></a>`).join('');
+ ?`<article class="club main glass" style="--c:${c.col}"><div class="ph"><img src="img/row.jpg" alt="Зал RUNA на Моисеева"><span class="pill">Флагман · 24/7</span></div><div class="bd"><div><h3>ул. ${c.addr}</h3><p>${c.note}</p><p><a href="${tl(c)}">${c.tel}</a></p></div>${acts(c)}</div></article>`
+ :`<article class="club sm glass" style="--c:${c.col}"><div class="top"><span class="pill">${c.short} · 24/7</span><span class="av"></span></div><div class="bd"><div><h3>ул. ${c.addr}</h3><p>${c.note}</p><p><a href="${tl(c)}">${c.tel}</a></p></div>${acts(c)}</div></article>`).join('');
+const MAPALL='https://yandex.ru/map-widget/v1/?theme=dark&ll=39.225%2C51.685&z=12&mode=search&text=chain_id%3A%28109248409451%29';
+const MAPS=Object.fromEntries(clubs.map(c=>[c.id,`https://yandex.ru/map-widget/v1/org/runa/${c.org}/?theme=dark`]));
+$('mtabs').innerHTML='<button class="tab" role="tab" aria-selected="true" data-m="all">Все клубы</button>'+clubs.map(c=>`<button class="tab" role="tab" aria-selected="false" data-m="${c.id}">${c.addr}</button>`).join('');
+$('mtabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;b.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});const id=b.dataset.m,c=clubs.find(x=>x.id==id);$('mtabs').querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t===b));$('mapf').src=c?MAPS[id]:MAPALL;$('mopen').href=c?rt(c):'https://yandex.ru/maps/193/voronezh/chain/runa/109248409451/'});
+$('cl').innerHTML=clubs.map(c=>`<div class="cr" style="--c:${c.col}"><span class="av"></span><span><b>ул. ${c.addr}</b><a class="ct2" href="${tl(c)}">${c.tel}</a></span><a class="em" href="${rt(c)}" target="_blank" rel="noopener">Маршрут</a></div>`).join('');
 
 const zones=[
  {id:'std',name:'Standart',img:'img/row.jpg',h:120,night:550,p4:350,p6:500,
@@ -599,6 +622,8 @@ $('tu').innerHTML=[[1000,200],[3000,1000],[5000,2000]].map(t=>`<div><span>Поп
 const revs=[['Евгений Горюнов','Пока что лучший клуб Воронежа. Классные админы, накидывают время за скачивание игр, помогают в случае чего. Скачал Cyberpunk 2077, игра крашила из-за драйверов: вместе с админом всё обновили, мне накинули времени, и игра заработала. Всем советую ;3'],['Илья Грачев','Лучший ПК-клуб из всех, в которых я был! Железо шик, комьюнити адекватное, и админы крутые.'],['Вася Гайдуков','Был в огромном количестве ПК-клубов страны, почти во всех в Воронеже и в других городах. И могу сделать вывод, что RUNA один из лучших! А так всё топ!']];
 $('rgrid').innerHTML=revs.map(r=>`<figure class="rc glass"><span class="av2">${r[0][0]}</span><div><q>${r[1]}</q><figcaption>${r[0]} · Яндекс Карты</figcaption></div></figure>`).join('');
 
+$('rcl').innerHTML=clubs.map(c=>`<div style="--c:${c.col}"><span class="av"></span><span><b>ул. ${c.addr}</b><small><i>★</i> ${c.r} · ${c.rc} оценок</small></span><span class="lk"><a href="https://yandex.ru/maps/org/runa/${c.org}/reviews/?add-review=true" target="_blank" rel="noopener">Оценить</a><a href="https://yandex.ru/maps/org/runa/${c.org}/reviews/" target="_blank" rel="noopener">Отзывы</a></span></div>`).join('');
+
 /* booking */
 const clubSel=$('b-club');clubSel.innerHTML=clubs.map(c=>`<option value="${c.id}">ул. ${c.addr}</option>`).join('');
 $('b-zone').innerHTML=zones.map((z,i)=>`<label><input type="radio" name="zone" id="bz-${z.id}" value="${z.id}"${i==0?' checked':''}><span>${z.name}</span></label>`).join('');
@@ -636,6 +661,7 @@ $('bf').addEventListener('submit',e=>{
  if(!n||p.length<10){(!n?$('b-name'):$('b-phone')).focus();return}
  const r=calc(),note=$('b-note').value.trim();
  $('msg').textContent=`Здравствуйте! Хочу забронировать в RUNA.\nКлуб: ул. ${r.c.addr}\nЗона: ${r.z.name}\nКогда: ${r.dt}, ${$('b-time').value}\nВремя: ${r.ml}\n${r.z.id=='ps5'?'Гостей':'Мест'}: ${st.seats}\nСумма по прайсу: ${rub(r.total)}\nИмя: ${n}\nТелефон: ${$('b-phone').value.trim()}${note?'\nКомментарий: '+note:''}`;
+ $('bphone').textContent=r.c.tel;$('bphone').href=tl(r.c);
  $('calc').style.display='none';$('done').classList.add('on');
  if(innerWidth<900)$('sum').scrollIntoView({behavior:'smooth',block:'start'});
 });
